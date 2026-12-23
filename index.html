@@ -1630,6 +1630,13 @@ main { padding: 4px 0 8px; }
     scrollToEl(resultEl);
   });
 
+  resultText.addEventListener('focus', function () {
+    try { resultText.select(); } catch (e) {}
+  });
+  resultText.addEventListener('click', function () {
+    try { resultText.select(); } catch (e) {}
+  });
+
   document.getElementById('copy-apply').addEventListener('click', function () {
     copyText(resultText.value).then(function (ok) {
       toast(ok ? '신청 내용을 복사했어요. 문자로 보내주세요.' : '복사가 안 되면 글상자를 길게 눌러 복사해 주세요.');
