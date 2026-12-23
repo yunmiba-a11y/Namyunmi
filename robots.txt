@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yunmiba-a11y.github.io/Namyunmi/sitemap.xml
