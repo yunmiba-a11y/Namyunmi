@@ -592,7 +592,7 @@ main { padding: 4px 0 8px; }
   .tabs-inner { width: min(100% - 48px, 940px); justify-content: center; gap: 8px; }
   .tab { flex: 0 0 auto; padding-inline: 18px; }
   .apply-choose { grid-template-columns: 1fr 1fr; gap: 14px; }
-  .apply-choose > .apply-card:last-of-type { grid-column: 1 / -1; }
+  .apply-choose > a.apply-card { grid-column: 1 / -1; }
   .apply-choose > .fine { grid-column: 1 / -1; }
   .wizard, .result, .wizard-form { max-width: 640px; }
   .wizard-form .step-fields { gap: 30px; }
@@ -779,7 +779,7 @@ main { padding: 4px 0 8px; }
         <button class="btn btn-primary" type="button" data-goto="apply">수업 신청하기</button>
         <a class="btn btn-soft" href="sms:01022217222">문자 보내기</a>
         <button class="btn btn-soft" type="button" data-copy="01022217222" data-copy-msg="010-2221-7222 번호를 복사했어요">번호 복사</button>
-        <a class="btn btn-soft" href="https://www.instagram.com/raviayoga" target="_blank" rel="noopener">인스타그램 @raviyoga</a>
+        <a class="btn btn-soft" href="https://www.instagram.com/raviayoga" target="_blank" rel="noopener">인스타그램 @raviayoga</a>
       </div>
     </section>
 
@@ -1528,7 +1528,7 @@ main { padding: 4px 0 8px; }
         } else if (f.type === 'checkbox') {
           var cv = (a[f.id] || []).join(', ');
           if (other) cv = (cv ? cv + ' / ' : '') + '기타: ' + other;
-          lines.push('· ' + f.label + ': ' + (cv || '선택 없음'));
+          if (cv) lines.push('· ' + f.label + ': ' + cv);
         } else if (f.type === 'scale10') {
           if (a[f.id]) lines.push('· ' + f.label + ': ' + a[f.id] + ' / 10');
         } else {
