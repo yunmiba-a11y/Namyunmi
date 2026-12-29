@@ -146,12 +146,12 @@ img, svg { display: block; }
 .masthead { padding: calc(16px + env(safe-area-inset-top)) 0 12px; }
 .masthead-row { width: min(100% - 36px, 940px); margin-inline: auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .masthead-brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
-/* 정사각형 로고(1024×1024, 흰 바탕) — 가운데 로고 부분만 확대해 둥근 사각 타일에 담는다 */
+/* 정사각형 로고(1024×1024, 흰 바탕) — 여백을 줄여 큼직하게 잡은 로고를 둥근 사각 타일에 그대로 담는다 */
 .brand-mark {
   width: 52px; height: 52px; flex: none; border-radius: 16px; overflow: hidden;
   background: #FFFFFF; box-shadow: 0 2px 12px -6px rgb(44 37 32 / .35);
 }
-.brand-mark img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; transform: scale(3.1); transform-origin: 50% 50%; }
+.brand-mark img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
 .brand-mark-sm { width: 40px; height: 40px; border-radius: 12px; }
 @media (prefers-color-scheme: light) {
   /* 흰 바탕은 곱하기(blend)로 아이보리 배경에 자연스럽게 이어지게 */
